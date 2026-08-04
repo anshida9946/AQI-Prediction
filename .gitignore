@@ -1,0 +1,72 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python distribution
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Model Files
+*.pkl
+*.joblib
+*.h5
+*.sav
+
+# Dataset (optional)
+# Uncomment if you don't want to upload datasets
+# *.csv
+# *.zip
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+
+# Test & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated Figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Google Colab
+/content/
+
+# Jupyter Runtime
+.jupyter/
